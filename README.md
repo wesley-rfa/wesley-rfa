@@ -35,11 +35,6 @@ I've been building backend systems and integrations for 6+ years, mostly with **
 **AI-assisted development**<br>
 <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white"> <img src="https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white">
 
-### GitHub stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=wesley-rfa&show_icons=true&hide_border=true&count_private=true&theme=default" alt="GitHub stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=wesley-rfa&layout=compact&hide_border=true&theme=default" alt="Top languages">
-</p>
+---
 
 Most of my professional work lives in private company repositories. The pinned projects below are personal and study projects.
